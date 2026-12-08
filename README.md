@@ -126,4 +126,4 @@ War Thunder Skin Studio
             1. Leave the Export Folder field blank; this means it will write directly. The original was backed up in step 4.
             2. Click Export Skin.
             3. In-game, open Customization, click the button to refresh the custom camo list, then select the skin. No need to
-            exit the game.
+            exit the game. 
