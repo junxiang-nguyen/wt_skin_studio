@@ -1,1 +1,1 @@
-# wt_skin_studio
+War Thunder Skin Studio
