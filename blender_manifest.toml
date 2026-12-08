@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "wt_skin_studio"
+version = "1.6.0"
+name = "WT Skin Studio"
+tagline = "Paint War Thunder fixed camouflages on a ripped model"
+maintainer = "Jun Nguyen"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Paint", "Material"]
+
+[permissions]
+files = "Read War Thunder skin templates and write exported skin textures"
